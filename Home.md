@@ -10,12 +10,12 @@
 
 ## Team
 
-Emily Chan
-Harry Xenofontos
-Fardeen Shahanshah
-Elsa Nartey
-Emily Taylor
-Maheen Ejaz
+-Emily Chan
+-Harry Xenofontos
+-Fardeen Shahanshah
+-Elsa Nartey
+-Emily Taylor
+-Maheen Ejaz
 
 **Mentor:** Noah
 
