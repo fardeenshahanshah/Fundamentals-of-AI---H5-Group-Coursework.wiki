@@ -1,3 +1,3 @@
 **# Welcome to the H5's Fundamentals of AI Group-Coursework!**
 
-This GitHub page contains supplementary files created during the group coursework.
+This repository will contain all the supplementary files created during Fundamentals of AI group coursework.
