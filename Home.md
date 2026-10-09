@@ -4,7 +4,6 @@ Programme: MSc Artificial Intelligence for Medicine and Health
 
 Status: In progress
 
-**Website:** [Project page](https://fardeenshahanshah.github.io/Fundamentals-of-AI---Group-Coursework-H5-/)
 **Repository:** [View the code and files](https://github.com/fardeenshahanshah/Fundamentals-of-AI---Group-Coursework-H5-)
 
 ---
