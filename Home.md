@@ -1,8 +1,8 @@
 # Welcome to H5's Fundamentals of AI Group Coursework
 
-Programme: MSc Artificial Intelligence for Medicine and Health
+**Programme:** MSc Artificial Intelligence for Medicine and Health
 
-Status: In progress
+**Status:** In progress
 
 **Repository:** [View the code and files](https://github.com/fardeenshahanshah/Fundamentals-of-AI---Group-Coursework-H5-)
 
