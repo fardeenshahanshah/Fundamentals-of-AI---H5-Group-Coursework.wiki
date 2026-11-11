@@ -6,7 +6,7 @@
 
 **Repository:** [View the code and files](https://github.com/fardeenshahanshah/Fundamentals-of-AI---Group-Coursework-H5-)
 
-**Coding Notebook:** [Attach Google Co Lab Notebook]
+**Coding Notebook:** [Google Co-Lab](https://colab.research.google.com/drive/1kd0hxrg_QJ-YpIo7jjvHhIBHc55InWtZ#scrollTo=J_cL3t4SeYMy)
 
 ---
 
