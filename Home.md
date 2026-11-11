@@ -21,7 +21,7 @@
 
 **Mentor:** Noah
 
-## Overview: 
+## Overview
 
 **Title:** Predicting 2025 Emergency and Urgent Care Utilization Using Longitudinal Synthetic Patient Records (2023--2024)
 
